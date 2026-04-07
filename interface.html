@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetFlix 登入</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>登入 NetFlix</h1>
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="email" id="email" placeholder="電子郵件地址" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="密碼" required>
+            </div>
+            <button type="submit" class="login-btn">登入</button>
+            <div class="help-links">
+                <label><input type="checkbox"> 記住我</label>
+                <a href="#">需要協助嗎？</a>
+            </div>
+        </form>
+        <div class="signup-prompt">
+            還不是會員嗎？ <a href="#">立即註冊</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
